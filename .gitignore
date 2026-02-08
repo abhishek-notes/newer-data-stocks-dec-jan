@@ -1,0 +1,16 @@
+data/
+analysis_output/
+backtest_results/
+results/
+temp/
+market_truth_data/
+**/__pycache__/
+*.parquet
+*.csv
+*.log
+*.txt
+*.gz
+*.partial
+!*.md
+!config/*.csv
+.DS_Store
